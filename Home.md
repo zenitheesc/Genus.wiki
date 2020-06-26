@@ -23,7 +23,9 @@ protocols such as UART, I²C, SPI, and CAN,
 in addition to generic digital ports and
 some interrupt and control ports.
 
-
+<p align="center">
+  <img src="https://github.com/zenitheesc/Zenith-Wiki/blob/gh-pages/assets/images/genus1.png" />
+</p>
 ![](https://github.com/zenitheesc/Zenith-Wiki/blob/gh-pages/assets/images/genus1.png)
 
 
