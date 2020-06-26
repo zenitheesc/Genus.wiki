@@ -1,5 +1,8 @@
 ![](https://github.com/zenitheesc/Report_Maker/blob/master/Wiki/zenith-faixa.png)
-Genus is a generic hardware platform
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/h8GXqbKHORs" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
+  Genus is a generic hardware platform
 aimed at instrumentation in aerospace
 projects. This project was developed
 seeking to create a set of devices which
@@ -8,7 +11,7 @@ group Zenith EESC-USP, in a flexible,
 efficient and adaptive way.
 
 
-The project is based on the
+  The project is based on the
 implementation of a logic bus developed
 by the group and named as Z-bus. The bus
 has the function of allowing changes in the
@@ -25,14 +28,14 @@ some interrupt and control ports.
 ![](https://github.com/zenitheesc/Zenith-Wiki/blob/gh-pages/assets/images/genus1.png)
 
 
-This bus was implemented in a main board
+  This bus was implemented in a main board
 named Genus Board. In addition to
 implementing the bus, this board is
 responsible for receiving the connection of
 a battery pack converting to the required
 voltage levels and distributing the energy.
 
-In addition to the Genus Board, the system
+  In addition to the Genus Board, the system
 has modular boards which can perform
 dedicated processing for applications,
 remote control and monitoring, sensing
@@ -47,7 +50,7 @@ some compatibility requirements are used.
 
 ![](https://github.com/zenitheesc/Zenith-Wiki/blob/gh-pages/assets/images/genus2.png)
 
-Genus Architecture are based on Zenith
+  Genus Architecture are based on Zenith
 EESC/USP requirements, but also can be
 used to general embedded
 instrumentation applications. To verify if
