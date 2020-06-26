@@ -26,7 +26,6 @@ some interrupt and control ports.
 <p align="center">
   <img src="https://github.com/zenitheesc/Zenith-Wiki/blob/gh-pages/assets/images/genus1.png" />
 </p>
-![](https://github.com/zenitheesc/Zenith-Wiki/blob/gh-pages/assets/images/genus1.png)
 
 
   This bus was implemented in a main board
@@ -49,7 +48,9 @@ compatible with Z-bus, and Generic Boards
 which can follow any development model if
 some compatibility requirements are used.
 
-![](https://github.com/zenitheesc/Zenith-Wiki/blob/gh-pages/assets/images/genus2.png)
+<p align="center">
+  <img src="https://github.com/zenitheesc/Zenith-Wiki/blob/gh-pages/assets/images/genus2.png" />
+</p>
 
   Genus Architecture are based on Zenith
 EESC/USP requirements, but also can be
