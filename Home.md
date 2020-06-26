@@ -68,5 +68,5 @@ measurements in stratosphere.
 
 
 
-<p align = "center">[![](https://github.com/zenitheesc/Zenith-Wiki/blob/gh-pages/assets/images/genus-tn.png?raw=true)](http://www.youtube.com/watch?v=h8GXqbKHORs "Genus")</p>
+[![](https://github.com/zenitheesc/Zenith-Wiki/blob/gh-pages/assets/images/genus-tn.png?raw=true)](http://www.youtube.com/watch?v=h8GXqbKHORs "Genus")
 
