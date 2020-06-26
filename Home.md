@@ -1,7 +1,5 @@
 ![](https://github.com/zenitheesc/Report_Maker/blob/master/Wiki/zenith-faixa.png)
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/h8GXqbKHORs" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-
   Genus is a generic hardware platform
 aimed at instrumentation in aerospace
 projects. This project was developed
