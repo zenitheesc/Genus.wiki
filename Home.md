@@ -1,8 +1,6 @@
 ![](https://github.com/zenitheesc/Report_Maker/blob/master/Wiki/zenith-faixa.png)
 # Genus - Zenith hardware platform for instrumentation
 
-[![](https://github.com/zenitheesc/Zenith-Wiki/blob/gh-pages/assets/images/genus-tn.png?raw=true)](http://www.youtube.com/watch?v=h8GXqbKHORs "Genus")
-
   Genus is a generic hardware platform
 aimed at instrumentation in aerospace
 projects. This project was developed
@@ -64,3 +62,5 @@ developments, the group aims to produce
 some Features Boards to deals with
 thermal, radiation and pressure
 measurements in stratosphere.
+
+[![](https://github.com/zenitheesc/Zenith-Wiki/blob/gh-pages/assets/images/genus-tn.png?raw=true)](http://www.youtube.com/watch?v=h8GXqbKHORs "Genus")
